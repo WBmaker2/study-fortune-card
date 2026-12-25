@@ -21,6 +21,8 @@ async function expectNoSeriousViolations(page: Page, label: string): Promise<voi
 test("주요 화면에 자동 접근성 검사(axe) 심각·중대 위반이 없다", async ({ page }) => {
   test.setTimeout(120_000);
   await page.clock.setFixedTime(new Date(2026, 11, 25, 9, 0, 0));
+  // 색 전환 중간 상태(120ms transition)가 검사에 걸리지 않도록 모션 줄이기로 검사한다.
+  await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("/");
   await page.evaluate(() => localStorage.clear());
   await page.reload();

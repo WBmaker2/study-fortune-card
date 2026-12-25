@@ -32,3 +32,4 @@
 - 앱을 GitHub 저장소(WBmaker2/study-fortune-card)에 올리고 GitHub Pages에 배포했습니다.
   - 주소: https://wbmaker2.github.io/study-fortune-card/
   - main 브랜치에 푸시하면 카드 검증·단위 테스트·빌드를 거쳐 자동으로 배포되도록 배포 워크플로를 더했습니다.
+- 자동 검사가 컴퓨터 환경에 따라 흔들리지 않도록 접근성 검사 설정과 브라우저별 반응 시간 기준을 다듬었습니다.
