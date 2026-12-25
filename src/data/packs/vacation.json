@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "id": "vacation",
+  "kind": "season",
+  "title": "방학",
+  "description": "느슨해지기 쉬운 방학 날, 리듬을 가볍게 이어 주는 12장 카드예요.",
+  "disclaimer": "재미와 응원을 위한 카드 · 미래를 예언하지 않아요",
+  "categories": {
+    "start": {
+      "label": "시작",
+      "color": "cat-start",
+      "symbol": "sprout",
+      "intro": "작은 첫걸음을 떼는 카드예요. 책을 펴고 한 가지부터 가볍게 시작해 봐요."
+    },
+    "focus": {
+      "label": "집중",
+      "color": "cat-focus",
+      "symbol": "lamp",
+      "intro": "한곳에 마음을 모으는 카드예요. 잠깐 타이머를 켜고 한 가지에만 집중해 봐요."
+    },
+    "rest": {
+      "label": "회복",
+      "color": "cat-rest",
+      "symbol": "wave",
+      "intro": "숨을 고르고 다시 힘을 채우는 카드예요. 잠깐 쉬어 가도 괜찮아요."
+    },
+    "connect": {
+      "label": "연결",
+      "color": "cat-connect",
+      "symbol": "bridge",
+      "intro": "친구와 선생님께 한 걸음 다가가는 카드예요. 함께하면 더 쉬워지는 일을 해 봐요."
+    }
+  },
+  "cards": [
+    {
+      "id": "start-01",
+      "category": "start",
+      "symbol": "sprout",
+      "title": "방학 하루 계획",
+      "message": "방학에는 하루가 길어 보여서 오히려 아무것도 못 할 때가 있어요. 오늘 해 볼 일 두 개만 가볍게 적어 봐요.",
+      "action": "오늘 해 볼 일 2개만 메모에 적기",
+      "timeMin": 3,
+      "question": "오늘 두 가지 중 먼저 하고 싶은 것은 무엇인가요?",
+      "review": "draft"
+    },
+    {
+      "id": "start-02",
+      "category": "start",
+      "symbol": "sprout",
+      "title": "늦잠 리듬",
+      "message": "방학 동안 흐트러진 리듬은 한 번에 고치려 하면 힘들어요. 오늘은 평소보다 30분만 일찍 일어나 물 한 잔을 마셔 봐요.",
+      "action": "평소보다 30분만 일찍 일어나 물 한 잔 마시기",
+      "timeMin": 3,
+      "question": "조금 일찍 일어나니 하루가 어떻게 달라 보이나요?",
+      "review": "draft"
+    },
+    {
+      "id": "start-03",
+      "category": "start",
+      "symbol": "sprout",
+      "title": "방학 숙제 첫 장",
+      "message": "방학 숙제는 끝이 멀어 보여서 시작이 어려워요. 오늘은 첫 장이나 첫 문제 하나만 펼쳐서 손을 움직여 봐요.",
+      "action": "방학 숙제나 과제 첫 부분 1개만 시작하기",
+      "timeMin": 10,
+      "question": "첫 부분을 시작하니 숙제가 얼마나 가까워졌나요?",
+      "review": "draft"
+    },
+    {
+      "id": "focus-01",
+      "category": "focus",
+      "symbol": "lamp",
+      "title": "읽고 싶던 책",
+      "message": "방학에는 교과서 말고도 읽고 싶은 책을 만나기 좋아요. 오늘은 5쪽만 가볍게 읽어 보며 책의 문을 열어 봐요.",
+      "action": "읽고 싶었던 책 5쪽만 읽기",
+      "timeMin": 10,
+      "question": "오늘 읽은 부분에서 기억에 남는 문장은 무엇인가요?",
+      "review": "draft"
+    },
+    {
+      "id": "rest-01",
+      "category": "rest",
+      "symbol": "wave",
+      "title": "햇빛 한 줌",
+      "message": "방 안에만 오래 있으면 낮인지 밤인지 감각이 흐려져요. 창가나 바깥에서 5분만 햇빛을 쬐며 리듬을 깨워 봐요.",
+      "action": "창가나 바깥에서 햇빛 5분 쬐기",
+      "timeMin": 5,
+      "question": "햇빛을 쬐고 나니 기분이 어떻게 달라졌나요?",
+      "review": "draft"
+    },
+    {
+      "id": "rest-02",
+      "category": "rest",
+      "symbol": "wave",
+      "title": "방학 낮잠 정하기",
+      "message": "방학 낮잠은 길어지면 밤잠을 방해할 수 있어요. 졸릴 때만 20분 알람을 맞추고 짧게 쉬어 봐요.",
+      "action": "졸릴 때만 20분 알람 맞춰 눈 붙이기",
+      "timeMin": 20,
+      "question": "짧은 낮잠을 자고 나니 오후가 어떻게 느껴지나요?",
+      "review": "draft"
+    },
+    {
+      "id": "rest-03",
+      "category": "rest",
+      "symbol": "wave",
+      "title": "좋아하는 취미",
+      "message": "방학은 좋아하는 일에 마음을 쏟기 좋은 시간이에요. 오늘은 좋아하는 취미나 놀이를 15분 동안 마음껏 즐겨 봐요.",
+      "action": "좋아하는 취미나 놀이 15분 즐기기",
+      "timeMin": 15,
+      "question": "좋아하는 일을 하고 나니 기분이 어떻게 충전됐나요?",
+      "review": "draft"
+    },
+    {
+      "id": "connect-01",
+      "category": "connect",
+      "symbol": "bridge",
+      "title": "가족과 한마디",
+      "message": "방학 동안 집에 있어도 대화는 생각보다 적을 수 있어요. 가족에게 오늘 있었던 재미있는 일 하나를 먼저 꺼내 봐요.",
+      "action": "가족에게 오늘 있었던 일 한 가지 이야기하기",
+      "timeMin": 5,
+      "question": "가족과 이야기하고 나니 어떤 기분이 들었나요?",
+      "review": "draft"
+    },
+    {
+      "id": "connect-02",
+      "category": "connect",
+      "symbol": "bridge",
+      "title": "멀어진 친구",
+      "message": "방학 동안 연락이 뜸했던 친구가 떠오를 때가 있어요. 짧은 안부 메시지 하나로 반가운 연결을 다시 만들어 봐요.",
+      "action": "오랜만에 연락이 뜸했던 친구에게 안부 메시지 보내기",
+      "timeMin": 3,
+      "question": "친구에게 어떤 안부를 전하고 싶나요?",
+      "review": "draft"
+    },
+    {
+      "id": "connect-03",
+      "category": "connect",
+      "symbol": "bridge",
+      "title": "집안일 하나",
+      "message": "내가 먼저 하는 작은 집안일은 가족에게 큰 고마움이 돼요. 오늘은 설거지나 정리 중 하나를 먼저 해 봐요.",
+      "action": "가족을 위해 집안일 1개 먼저 하기",
+      "timeMin": 5,
+      "question": "내가 한 집안일로 가족은 어떤 표정을 지었나요?",
+      "review": "draft"
+    },
+    {
+      "id": "connect-04",
+      "category": "connect",
+      "symbol": "bridge",
+      "title": "같이 걷기",
+      "message": "나란히 걸으면 말이 더 편하게 오가요. 가족이나 친구에게 같이 걸으러 가자고 하고 15분만 걸어 봐요.",
+      "action": "가족이나 친구와 15분 산책하기",
+      "timeMin": 15,
+      "question": "함께 걸으면서 어떤 이야기가 오갔나요?",
+      "review": "draft"
+    },
+    {
+      "id": "connect-05",
+      "category": "connect",
+      "symbol": "bridge",
+      "title": "방학 약속",
+      "message": "방학이 지나면 만나기 어려워지기 쉬워요. 친구와 연락해 방학 중 만날 날짜 하나를 가볍게 정해 봐요.",
+      "action": "친구와 방학 중 만날 날짜 1개 정하기",
+      "timeMin": 3,
+      "question": "친구와 만나면 무엇을 함께 하고 싶나요?",
+      "review": "draft"
+    }
+  ]
+}

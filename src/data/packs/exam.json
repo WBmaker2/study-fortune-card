@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "id": "exam",
+  "kind": "season",
+  "title": "시험 기간",
+  "description": "시험을 앞둔 날, 작은 집중과 회복을 오가는 12장 카드예요.",
+  "disclaimer": "재미와 응원을 위한 카드 · 미래를 예언하지 않아요",
+  "categories": {
+    "start": {
+      "label": "시작",
+      "color": "cat-start",
+      "symbol": "sprout",
+      "intro": "작은 첫걸음을 떼는 카드예요. 책을 펴고 한 가지부터 가볍게 시작해 봐요."
+    },
+    "focus": {
+      "label": "집중",
+      "color": "cat-focus",
+      "symbol": "lamp",
+      "intro": "한곳에 마음을 모으는 카드예요. 잠깐 타이머를 켜고 한 가지에만 집중해 봐요."
+    },
+    "rest": {
+      "label": "회복",
+      "color": "cat-rest",
+      "symbol": "wave",
+      "intro": "숨을 고르고 다시 힘을 채우는 카드예요. 잠깐 쉬어 가도 괜찮아요."
+    },
+    "connect": {
+      "label": "연결",
+      "color": "cat-connect",
+      "symbol": "bridge",
+      "intro": "친구와 선생님께 한 걸음 다가가는 카드예요. 함께하면 더 쉬워지는 일을 해 봐요."
+    }
+  },
+  "cards": [
+    {
+      "id": "start-01",
+      "category": "start",
+      "symbol": "sprout",
+      "title": "시험 범위 확인",
+      "message": "시험 범위가 넓어 보이면 어디서부터 손대야 할지 막막해요. 범위표를 펴고 오늘 볼 부분 딱 하나만 표시해 봐요.",
+      "action": "시험 범위표를 펴고 오늘 볼 부분 1개 표시하기",
+      "timeMin": 3,
+      "question": "오늘 꼭 볼 부분은 어디인가요?",
+      "review": "draft"
+    },
+    {
+      "id": "start-02",
+      "category": "start",
+      "symbol": "sprout",
+      "title": "첫 문제 감 잡기",
+      "message": "시험이 멀게만 느껴지는 날에는 문제를 먼저 만져 보는 게 좋아요. 예시 문제 하나를 풀어 보며 감을 잡아 봐요.",
+      "action": "작년 기출이나 예시 문제 1개만 풀어 보기",
+      "timeMin": 5,
+      "question": "문제를 먼저 보니 시험이 조금 가까워졌나요?",
+      "review": "draft"
+    },
+    {
+      "id": "focus-01",
+      "category": "focus",
+      "symbol": "lamp",
+      "title": "핵심만 3개",
+      "message": "모든 내용을 다 외우려고 하면 머리가 복잡해져요. 오늘 볼 단원에서 꼭 알아야 할 핵심 개념 세 개만 먼저 뽑아 봐요.",
+      "action": "오늘 공부할 단원에서 핵심 개념 3개 뽑기",
+      "timeMin": 10,
+      "question": "세 가지 중 가장 자주 나올 것 같은 것은 무엇인가요?",
+      "review": "draft"
+    },
+    {
+      "id": "focus-02",
+      "category": "focus",
+      "symbol": "lamp",
+      "title": "시간 재고 풀기",
+      "message": "시험에서는 아는 것도 시간 안에 풀어야 해요. 타이머를 켜고 정해진 시간 안에 문제를 풀어 보며 감각을 익혀 봐요.",
+      "action": "타이머를 켜고 예상 시간 안에 문제 풀기",
+      "timeMin": 20,
+      "question": "시간을 재 보니 어떤 문제에서 멈칫했나요?",
+      "review": "draft"
+    },
+    {
+      "id": "focus-03",
+      "category": "focus",
+      "symbol": "lamp",
+      "title": "헷갈린 것 카드",
+      "message": "헷갈리는 부분은 크게 적어 두면 더 어렵게 느껴져요. 작은 카드에 한 줄로 줄여 적고 눈에 보이는 곳에 두어 봐요.",
+      "action": "헷갈리는 개념 1개를 작은 메모 카드에 적기",
+      "timeMin": 8,
+      "question": "헷갈린 개념을 한 줄로 줄이면 어떻게 표현할 수 있나요?",
+      "review": "draft"
+    },
+    {
+      "id": "focus-04",
+      "category": "focus",
+      "symbol": "lamp",
+      "title": "답안 먼저 쓰기",
+      "message": "긴 답안을 한 번에 쓰려면 시작이 어려워요. 답에 꼭 들어갈 핵심 단어 세 개를 먼저 메모하고 문장으로 이어 봐요.",
+      "action": "서술형 답안의 핵심 단어 3개 먼저 메모하기",
+      "timeMin": 10,
+      "question": "핵심 단어를 먼저 적으니 답이 더 잘 떠오르나요?",
+      "review": "draft"
+    },
+    {
+      "id": "focus-05",
+      "category": "focus",
+      "symbol": "lamp",
+      "title": "틀린 이유 찾기",
+      "message": "틀린 문제를 다시 푸는 것만으로는 부족할 때가 있어요. 왜 틀렸는지 한 줄로 적어 두면 다음에 같은 함정을 피할 수 있어요.",
+      "action": "틀린 문제 1개에서 틀린 이유 한 줄 적기",
+      "timeMin": 12,
+      "question": "틀린 이유를 알면 다음에 어떻게 달라질까요?",
+      "review": "draft"
+    },
+    {
+      "id": "rest-01",
+      "category": "rest",
+      "symbol": "wave",
+      "title": "시험 날 아침 숨",
+      "message": "긴장하면 숨이 짧아지고 몸이 굳기 쉬워요. 시험지를 받기 전 1분 동안 천천히 숨을 고르며 몸의 힘을 빼 봐요.",
+      "action": "시험 전 1분 동안 천천히 숨 고르기",
+      "timeMin": 1,
+      "question": "숨을 고르고 나니 손과 어깨가 어떻게 느껴지나요?",
+      "review": "draft"
+    },
+    {
+      "id": "rest-02",
+      "category": "rest",
+      "symbol": "wave",
+      "title": "어깨 내리기",
+      "message": "시험 기간에는 모르는 사이 어깨에 힘이 잔뜩 들어가 있어요. 어깨를 올렸다가 편하게 내리기를 세 번 하며 긴장을 풀어 봐요.",
+      "action": "어깨를 귀까지 올렸다가 툭 내리기 3번",
+      "timeMin": 2,
+      "question": "어깨를 내리고 나니 마음도 조금 가벼워졌나요?",
+      "review": "draft"
+    },
+    {
+      "id": "rest-03",
+      "category": "rest",
+      "symbol": "wave",
+      "title": "물 한 잔과 창밖",
+      "message": "책상에만 오래 붙어 있으면 머리가 무거워져요. 물 한 잔을 천천히 마시고 창밖을 30초 바라보며 쉬어 가요.",
+      "action": "물 한 잔 마시고 창밖 30초 바라보기",
+      "timeMin": 2,
+      "question": "창밖을 보니 머리가 어떤 느낌으로 바뀌었나요?",
+      "review": "draft"
+    },
+    {
+      "id": "rest-04",
+      "category": "rest",
+      "symbol": "wave",
+      "title": "잠깐의 낮잠",
+      "message": "시험 전날 밤을 새우면 다음 날 머리가 무거워져요. 늦게까지 붙잡기보다 일찍 잠자리에 들어 내일의 나를 준비해 봐요.",
+      "action": "밤늦게까지 붙잡지 않고 잠자리 준비하기",
+      "timeMin": 10,
+      "question": "푹 자고 일어난 내일 아침이 기대되나요?",
+      "review": "draft"
+    },
+    {
+      "id": "connect-01",
+      "category": "connect",
+      "symbol": "bridge",
+      "title": "같이 확인하기",
+      "message": "혼자 헷갈리던 개념도 친구에게 말로 설명하면 또렷해져요. 친구와 개념 하나를 골라 서로 설명해 봐요.",
+      "action": "친구와 헷갈린 개념 1개 서로 설명하기",
+      "timeMin": 8,
+      "question": "친구에게 설명하다가 새롭게 이해된 부분이 있나요?",
+      "review": "draft"
+    }
+  ]
+}

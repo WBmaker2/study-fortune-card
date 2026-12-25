@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright browsers (Chromium, WebKit, Firefox)
+        run: npx playwright install --with-deps chromium webkit firefox
+
+      - name: Validate card packs (banned words, lengths, duplicates)
+        run: npm run validate:cards
+
+      - name: Unit tests (Vitest)
+        run: npm test
+
+      - name: Build (type check + Vite)
+        run: npm run build
+
+      - name: E2E tests (Chromium full + WebKit/Firefox core + axe accessibility)
+        run: npx playwright test
+
+      - name: Lighthouse accessibility (>= 90)
+        run: node scripts/audit-lighthouse.mjs
+
+      - name: Upload Playwright report on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: playwright-test-results
+          path: test-results/
+          retention-days: 7

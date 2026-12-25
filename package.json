@@ -1,0 +1,29 @@
+{
+  "name": "study-fortune-card",
+  "private": true,
+  "version": "1.0.0",
+  "description": "오늘의 공부 운세 카드 — 하루 한 장 공부 부적 카드를 뽑는 가벼운 의식 앱",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:e2e": "npm run build && playwright test",
+    "validate:cards": "node scripts/validate-cards.mjs",
+    "icons": "node scripts/generate-icons.mjs",
+    "audit:lighthouse": "npm run build && node scripts/audit-lighthouse.mjs"
+  },
+  "dependencies": {
+    "html-to-image": "^1.11.13"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.0.0",
+    "lighthouse": "^13.9.1",
+    "typescript": "^5.9.0",
+    "vite": "^7.1.0",
+    "vitest": "^3.2.0"
+  }
+}
